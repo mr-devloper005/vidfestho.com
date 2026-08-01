@@ -13,7 +13,12 @@ export const slot4BrandConfig = {
   productKind,
   ogImage: siteIdentity.ogImage,
   accents: {
-    primary: '#d32323',
-    surface: '#ffffff',
+    // Wanderlustt-inspired: dark ink + acidic yellow-green accent.
+    primary: '#dbff00',
+    surface: '#0f1116',
+  },
+  taskLabels: {
+    listing: 'Local Directory',
+    pdf: 'Reference Library',
   },
 } as const
